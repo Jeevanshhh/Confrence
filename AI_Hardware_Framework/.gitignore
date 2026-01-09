@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+models/baseline/baseline_model/
+models/optimized/
+reports/deployment_report.csv
